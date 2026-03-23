@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- LEFT SIDE -->
+  <div class="left">
+    <h2>Get Started Now</h2>
+
+    <form id="signupForm">
+      <label>Name</label>
+<input type="text" id="name" placeholder="Enter your name" required>
+      <label>Email address</label>
+      <input type="email" id="email" placeholder="Enter your email" >
+
+      <label>Password</label>
+      <input type="password" id="password" placeholder="Enter password" >
+
+      <div class="checkbox">
+        <input type="checkbox" id="agree" > I agree to the <a href="#">terms & policy</a>
+      </div>
+
+      <button type="submit">Signup</button>
+    </form>
+
+    <div class="divider">or</div>
+
+    <!-- SOCIAL BUTTONS -->
+    <div class="social">
+      <button class="google">
+        <i class="fab fa-google"></i> Sign in with Google
+      </button>
+
+      <button class="apple">
+        <i class="fab fa-apple"></i> Sign in with Apple
+      </button>
+    </div>
+
+    <p>Have an account? <a href="../login/login.html">Sign In</a></p>
+  </div>
+
+  <!-- RIGHT SIDE IMAGE -->
+  <div class="right"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

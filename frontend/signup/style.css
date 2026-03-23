@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* LEFT */
+.left {
+  width: 50%;
+  padding: 80px 60px; /* 👈 more top space */
+  background: #f8f8f8;
+}
+
+.left h2 {
+  margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ✅ FIXED CHECKBOX */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.checkbox input {
+  width: auto;
+  margin: 0;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #256628;
+}
+
+/* Divider */
+.divider {
+  text-align: center;
+  margin: 20px 0;
+  color: #999;
+}
+
+/* Social Buttons */
+.social {
+  display: flex;
+  gap: 10px;
+}
+
+.social button {
+  flex: 1;
+  background: white;
+  color: black;
+  border: 1px solid #ddd;
+}
+
+/* ✅ CENTER TEXT FIX */
+.left p {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.left a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* ✅ SIMPLE BACKGROUND IMAGE */
+.right {
+  width: 50%;
+  background: url("https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=800") no-repeat center;
+  background-size: cover;
+}
